@@ -1,0 +1,8 @@
+{
+  "scope": "BitTorrent 分块元数据校验：检验 piece_length 必须为 >=16384 的 2 的幂、SHA-1 摘要数组总长精确匹配分块数。",
+  "domain": "piece_length 合法/非 2 的幂、文件总长、pieces 字节数匹配与空名拒绝组合。",
+  "mutant": [
+    "pieces_bytes != expected_pieces * 20",
+    "pieces_bytes < expected_pieces * 20"
+  ]
+}
