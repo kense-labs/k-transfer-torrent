@@ -1,6 +1,6 @@
 namespace transfer_torrent;
 import std;
-import .internal.core;
+import .internal.transfer_torrent_core;
 
 struct TorrentMeta {
     ok:             bool = false,
@@ -26,10 +26,10 @@ fn parse_metadata(
     if name.len == 0 || total_len <= 0 {
         return TorrentMeta { ok: false, rc: 1, .. };
     }
-    if piece_len < 16384 || piece_len > 67108864 || !core::is_pow2(piece_len) {
+    if piece_len < 16384 || piece_len > 67108864 || !transfer_torrent_core::is_pow2(piece_len) {
         return TorrentMeta { ok: false, rc: 2, .. };
     }
-    let expected_pieces = core::ceil_div(total_len, piece_len);
+    let expected_pieces = transfer_torrent_core::ceil_div(total_len, piece_len);
     if pieces_bytes != expected_pieces * 20 {
         return TorrentMeta { ok: false, rc: 3, .. };
     }

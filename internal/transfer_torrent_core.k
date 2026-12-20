@@ -1,4 +1,4 @@
-namespace core;
+namespace transfer_torrent_core;
 import std;
 
 fn is_pow2(n: i64) -> bool {
