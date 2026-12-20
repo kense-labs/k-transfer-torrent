@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `26d6054eee9a456c659f298829e369c311a69077`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `d2cb421ad30f94747c6cfe4c07d0a2f59852ec6e`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为BitTorrent 分块元数据校验：检验 piece_length 必须为 >=16384 的 2 的幂、SHA-1 摘要数组总长精确匹配分块数。
 - [独立判据及枚举](model.k) 生成 32 个观察值，期望为真的有 4 个，为假的有 28 个。
 - 输入边界为piece_length 合法/非 2 的幂、文件总长、pieces 字节数匹配与空名拒绝组合。
