@@ -1,6 +1,6 @@
 # k-transfer-torrent
 
-K0509 · 分块分发元数据 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0509 · 分块分发元数据 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 BitTorrent 分块元数据校验：检验 piece_length 必须为 >=16384 的 2 的幂、SHA-1 摘要数组总长精确匹配分块数。
 
@@ -11,7 +11,7 @@ BitTorrent 分块元数据校验：检验 piece_length 必须为 >=16384 的 2 �
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import transfer_torrent;`：
 
 ```sh
-k add kense-labs/k-transfer-torrent --version "^0.1.0"
+k add kense-labs/k-transfer-torrent --version "^0.1.1"
 k lock
 k audit
 ```
