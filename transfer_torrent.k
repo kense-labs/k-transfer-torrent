@@ -9,7 +9,7 @@ struct TorrentMeta {
     last_piece_len: i64  = 0,
 }
 
-fn torrent_diagnostic(rc: i64) -> const u8[:] {
+inline fn torrent_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_torrent_name_or_length"; }
     if rc == 2 { return "invalid_piece_length"; }
@@ -17,7 +17,7 @@ fn torrent_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_torrent_error";
 }
 
-fn parse_metadata(
+inline fn parse_metadata(
     name:         const u8[:],
     total_len:    i64,
     piece_len:    i64,
